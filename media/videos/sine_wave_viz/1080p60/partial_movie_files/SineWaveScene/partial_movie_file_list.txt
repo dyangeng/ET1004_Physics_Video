@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/SineWaveScene/3529212410_2489564495_223132457.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/SineWaveScene/3040924799_1552334062_1328772543.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/SineWaveScene/3040924799_230918780_1589612689.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/SineWaveScene/3040924799_1754310298_1706596869.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/SineWaveScene/3040924799_1667054557_1628286903.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/SineWaveScene/3040924799_1754310298_102513199.mp4'

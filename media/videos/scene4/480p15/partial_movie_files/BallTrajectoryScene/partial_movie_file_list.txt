@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/1185818338_2797849510_223132457.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_3405786672_1285317353.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_1640528233_2365675028.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_4006668266_2612705783.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_2863388728_496482941.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_812935599_4123094708.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_1415183794_4198725645.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scene4/480p15/partial_movie_files/BallTrajectoryScene/624642324_2749144852_279097436.mp4'

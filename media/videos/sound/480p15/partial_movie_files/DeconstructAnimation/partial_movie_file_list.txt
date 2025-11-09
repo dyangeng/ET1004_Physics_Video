@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sound/480p15/partial_movie_files/DeconstructAnimation/1185818338_1839128356_1022480804.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sound/480p15/partial_movie_files/DeconstructAnimation/624642324_1968552414_3298116304.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sound/480p15/partial_movie_files/DeconstructAnimation/624642324_3758577847_2935675440.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sound/480p15/partial_movie_files/DeconstructAnimation/624642324_2408024828_2455914446.mp4'

@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/4165317829_1543080797_2358810818.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_285251681_2787727647.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_400564772_1600703577.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_1839128356_3240401178.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_2680743189_1124390160.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_2408024828_2802706712.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_2989106993_2273222320.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_3201849554_2327967746.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_3630375777_2953037580.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_2394729063_2007969579.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_2381062676_1236514111.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/sine_wave_viz/1080p60/partial_movie_files/PureToneUncertainty/88682890_1734327179_1456196219.mp4'

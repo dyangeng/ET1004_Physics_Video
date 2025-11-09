@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/3135659192_3198288568_223132457.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_2724325278_873538705.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_3940125203_47740280.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_2108762555_1003782658.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_3908343463_2985978094.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_2224992840_4269338216.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_2574473371_2928952791.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/test/480p15/partial_movie_files/HamiltonianFromSymmetry/4133424839_216052152_3731090564.mp4'

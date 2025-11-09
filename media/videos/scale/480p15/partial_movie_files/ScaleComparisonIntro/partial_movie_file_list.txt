@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scale/480p15/partial_movie_files/ScaleComparisonIntro/1185818338_3755265966_223132457.mp4'
+file 'file:C:/Users/58dya/OneDrive/文档/manim/manimations/media/videos/scale/480p15/partial_movie_files/ScaleComparisonIntro/624642324_3201849554_1328839825.mp4'
